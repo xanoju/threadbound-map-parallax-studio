@@ -2,7 +2,7 @@
 
 **Layered 2.5D arena builder with time-of-day lighting, rain, and calibrated wet floor reflections in Godot 4.6 (.NET 8 / C#)** for [Threadbound: Expedition Zero](https://github.com/xanoju/ProjetoLimb).
 
-![Map Parallax Studio — Weather & Wet Floor](docs/images/maps-01-editor-clima-piso.webp)
+![Map Parallax Studio — Live 5-Layer Parallax Pan](docs/images/maps-01-parallax-demo.gif)
 
 ## Problem Solved
 
@@ -16,6 +16,10 @@ Different industrial arenas have different floor heights and perspectives, causi
 - **Integrated Duel Arena Selector:** Lets players switch map, time-of-day, and rain/flooding live before starting a duel.
 
 ## Gallery
+
+| Map 2.5D Studio · DoF & Fog | Weather & Wet Floor Controls |
+| :---: | :---: |
+| ![DoF and Parallax Editor](docs/images/maps-02-dof-parallax-editor.webp) | ![Weather and Wet Floor](docs/images/maps-01-editor-clima-piso.webp) |
 
 | Live Arena & Weather Selector | Industrial Street · Sunset + Flooding | Skyline Viaduct · Night + Rain |
 | :---: | :---: | :---: |
