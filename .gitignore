@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+.godot/
+bin/
+obj/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
